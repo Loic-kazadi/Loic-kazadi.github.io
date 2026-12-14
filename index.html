@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Loïc Kazadi – Data Analyst junior, Kinshasa</title>
+<meta name="claude:search" content="Portfolio d’un data analyst junior basé à Kinshasa. Présente un projet de scoring de crédit pour une institution financière fictive (Kadea Finance) : pipeline Python et SQL, automatisation n8n, tableau de bord Power BI. Style sobre inspiré d’une scorecard : Approuver, Revoir, Refuser.">
+<meta name="description" content="Portfolio de Loïc Kazadi, Data Analyst junior à Kinshasa : Python, SQL, Power BI, n8n.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f5f8;--surface:#fff;--ink:#0f1b2d;--muted:#52606f;--line:#d5dce4;--ok:#0e7c4a;--rev:#b86e00;--no:#b3261e;--link:#0b5cad;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){.bar{color:#0d1520}:root:not([data-theme="light"]){--bg:#0d1520;--surface:#151f2e;--ink:#e8edf3;--muted:#9aa8b8;--line:#2a3849;--ok:#3ecf8e;--rev:#f0a93a;--no:#ff7a70;--link:#6cb4ff;color-scheme:dark}}
+.bar{color:#fff}
+:root[data-theme="dark"] .bar{color:#0d1520}
+:root[data-theme="dark"]{--bg:#0d1520;--surface:#151f2e;--ink:#e8edf3;--muted:#9aa8b8;--line:#2a3849;--ok:#3ecf8e;--rev:#f0a93a;--no:#ff7a70;--link:#6cb4ff;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15;margin:0}
+a{color:var(--link)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 1.25rem}
+nav{display:flex;gap:1.25rem;flex-wrap:wrap;padding:1.1rem 0;font-weight:600}
+nav a{color:var(--ink);text-decoration:none}nav a:hover{text-decoration:underline}
+.hero{padding:2.5rem 0 3rem}
+.hero h1{font-size:clamp(2.4rem,7vw,4.4rem);font-weight:800;letter-spacing:-.02em}
+.hero p.lead{font-size:1.25rem;max-width:42rem;color:var(--muted);margin:1rem 0 0}
+.gauge{margin:2.2rem 0 0;max-width:620px}
+.bar{position:relative;display:flex;height:2.6rem;border-radius:.4rem;overflow:hidden;font:700 .9rem "Bricolage Grotesque",sans-serif;color:#fff}
+.bar span{display:flex;align-items:center;justify-content:center}
+.z1{flex:50;background:var(--no)}.z2{flex:20;background:var(--rev)}.z3{flex:30;background:var(--ok)}
+.scale{display:flex;font-size:.85rem;color:var(--muted);margin-top:.3rem}
+.scale span:nth-child(1){flex:50}.scale span:nth-child(2){flex:20}.scale span:nth-child(3){flex:30}
+.gauge small{display:block;margin-top:.6rem;color:var(--muted);font-size:.95rem}
+.cta{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:2rem}
+.btn{display:inline-block;padding:.65rem 1.1rem;border:2px solid var(--ink);border-radius:.4rem;color:var(--ink);text-decoration:none;font-weight:600}
+.btn.pri{background:var(--ink);color:var(--bg)}
+section{padding:3rem 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:1.9rem;margin-bottom:1.2rem}
+.two{display:grid;grid-template-columns:1.4fr 1fr;gap:2.5rem}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0;list-style:none}
+.tags li{background:var(--surface);border:1px solid var(--line);padding:.3rem .75rem;border-radius:2rem;font-weight:600;font-size:.95rem}
+dl{margin:0}dt{font-weight:600}dd{margin:0 0 .8rem;color:var(--muted)}
+.proj-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
+.proj-head h3{font-size:1.6rem}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.75rem;margin:1.5rem 0}
+.kpi{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--ink);padding:.7rem .9rem}
+.kpi b{display:block;font:800 1.7rem "Bricolage Grotesque",sans-serif}
+.kpi span{color:var(--muted);font-size:.9rem}
+.k-ok{border-left-color:var(--ok)}.k-rev{border-left-color:var(--rev)}.k-no{border-left-color:var(--no)}
+.steps{counter-reset:s;padding:0;list-style:none;margin:1rem 0}
+.steps li{counter-increment:s;padding:.2rem 0 .9rem 2.6rem;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--ink);color:var(--bg);font:700 .9rem/1.8rem "Bricolage Grotesque",sans-serif;text-align:center}
+figure{margin:1.2rem 0;background:var(--surface);border:1px solid var(--line);padding:.6rem}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-size:.92rem;color:var(--muted);padding:.5rem .2rem 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}}
+.note{border-left:5px solid var(--rev);background:var(--surface);padding:.9rem 1.1rem;margin:1.5rem 0}
+.soon{border:2px dashed var(--line);padding:1.4rem;color:var(--muted)}
+footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Navigation"><a href="#apropos">À propos</a><a href="#projets">Projets</a><a href="#contact">Contact</a></nav>
+
+<header class="hero">
+<h1>Loïc Kazadi</h1>
+<p class="lead">Data Analyst junior, économiste de formation. De la donnée brute à la décision stratégique : je transforme des volumes de données dispersées et complexes en informations clés, claires, fiables et exploitables.</p>
+<ul class="tags" style="margin-top:1.2rem;max-width:42rem"><li>Compréhension des besoins métiers</li><li>Collecte et extraction multi-sources</li><li>Conception et création de pipelines de données</li><li>Nettoyage et préparation (Data Cleaning)</li><li>Structuration et modélisation</li><li>Analyse statistique et exploration</li><li>Prédiction (Machine Learning)</li><li>Data Visualisation et Reporting</li><li>Suivi de KPI</li><li>Data Storytelling et recommandations</li><li>Automatisation</li></ul>
+<div class="gauge" role="img" aria-label="Scorecard : 0 à 49 refuser, 50 à 69 revoir, 70 à 100 approuver">
+<div class="bar"><span class="z1">Refuser</span><span class="z2">Revoir</span><span class="z3">Approuver</span></div>
+<div class="scale"><span>0</span><span>50</span><span>70 → 100</span></div>
+<small>La scorecard de mon projet phare : un score de 0 à 100 décide du sort d’une demande de crédit.</small>
+</div>
+<div class="cta"><a class="btn pri" href="#projets">Voir mes projets</a><a class="btn" href="mailto:akazadimpindji@gmail.com">M’écrire</a></div>
+</header>
+</div>
+
+<section id="apropos"><div class="wrap two">
+<div>
+<h2>À propos</h2>
+<p>Licencié en Sciences économiques et de gestion (Université de Kinshasa), j’ai suivi la formation Data Analyst de Kadea Academy, certifiée Simplon. J’y ai construit un observatoire décisionnel complet, de la source ouverte jusqu’à la page de tableau de bord destinée à un directeur.</p>
+<p>Mon approche : coder d’abord la règle métier, la tester sur des cas limites, puis seulement ajouter du Machine Learning. Et dire clairement d’où viennent les données et ce qu’elles ne permettent pas de conclure.</p>
+</div>
+<div>
+<h2>Outils</h2>
+<ul class="tags"><li>Python</li><li>Pandas</li><li>SQL / SQLite</li><li>Power BI</li><li>n8n</li><li>Google Sheets</li><li>Excel</li><li>Scikit-learn</li></ul>
+<dl style="margin-top:1.4rem"><dt>Formation</dt><dd>Licence en Sciences économiques et de gestion, UNIKIN</dd><dt>Certification</dt><dd>Data Analyst, Simplon × Kadea Academy</dd></dl>
+</div></div></section>
+
+<section id="projets"><div class="wrap">
+<h2>Projets</h2>
+
+<article>
+<div class="proj-head"><h3>Kadea Finance : scoring de crédit</h3><span style="color:var(--muted)">Projet chef-d’œuvre, Kadea Academy, 2026</span></div>
+<p><b>Question du directeur :</b> à qui accorder un crédit, pour quel montant, et comment traiter chaque nouvelle demande sans refaire l’analyse à la main ?</p>
+
+<div class="kpis">
+<div class="kpi"><b>6 537</b><span>clients analysés</span></div>
+<div class="kpi k-ok"><b>18,5 %</b><span>taux d’approbation</span></div>
+<div class="kpi"><b>55,46</b><span>score moyen sur 100</span></div>
+<div class="kpi k-no"><b>23 %</b><span>défaut historique global du portefeuille</span></div>
+<div class="kpi k-no"><b>16,69 %</b><span>défaut historique des clients approuvés</span></div>
+<div class="kpi"><b>$2,14M</b><span>accordés sur $31,25M demandés</span></div>
+</div>
+
+<h3 style="font-size:1.3rem;margin-top:2rem">Ce que j’ai construit</h3>
+<ol class="steps">
+<li><b>Pipeline de données.</b> Collecte depuis l’API Zenodo et l’API Banque mondiale, avec triple repli (source, copie locale, générateur synthétique). Nettoyage sous Pandas avec mise en quarantaine des lignes invalides, puis chargement SQLite rejouable sans doublon, prouvé par un COUNT avant/après.</li>
+<li><b>Règle métier.</b> Scorecard de 0 à 100 fondée sur l’ancienneté, le revenu, l’historique de remboursement, le secteur et le montant demandé. Trois décisions (Approuver, Revoir, Refuser), un plafond de crédit et des cas limites testés.</li>
+<li><b>Automatisation n8n.</b> Une nouvelle demande de crédit, soumise via un formulaire Google Forms lié à Google Sheets, déclenche le flux : transformation et calcul du score, stockage de la décision, validation, puis e-mail de décision à l’analyste.</li>
+<li><b>Tableau de bord Power BI.</b> Une page « Décision » avec filtres (décision, score, segment, province, âge) et une page de répartition du portefeuille.</li>
+</ol>
+
+<figure><img src="assets/dashboard-decision.jpg" alt="Page Décision du tableau de bord Power BI : cartes KPI, score moyen par segment et top 10 des clients à financer" loading="lazy">
+<figcaption>Page « Décision » : six indicateurs, score moyen par segment et décision, top 10 des clients à financer.</figcaption></figure>
+
+<div class="grid2">
+<figure><img src="assets/dashboard-portefeuille.jpg" alt="Page portefeuille : carte par province et répartition du montant accordé par segment" loading="lazy">
+<figcaption>Portefeuille : 54,3 % du montant accordé va aux fonctionnaires, 45,4 % aux salariés du privé.</figcaption></figure>
+<figure><img src="assets/n8n-workflow.jpg" alt="Workflow n8n en cinq étapes : déclencheur, transformation, stockage, validation, notification" loading="lazy">
+<figcaption>Flux n8n : demande Google Forms enregistrée dans Google Sheets (déclencheur), transformation, stockage, validation, notification Gmail.</figcaption></figure>
+</div>
+<figure style="max-width:760px"><img src="assets/alerte-email.jpg" alt="E-mail d’alerte généré automatiquement avec le score 70 sur 100, la décision Revoir et un plafond de 5000 dollars" loading="lazy">
+<figcaption>E-mail reçu par l’analyste après une nouvelle demande : score 70/100, décision automatique, plafond accordé. Nom du client masqué.</figcaption></figure>
+
+<h3 style="font-size:1.3rem;margin-top:2rem">Analyse des résultats</h3>
+<ul>
+<li><b>Une politique très sélective.</b> Seuls 18,5 % des clients sont approuvés, et les montants accordés ($2,14M) représentent environ 6,8 % des montants demandés ($31,25M) : le plafonnement réduit fortement l’exposition.</li>
+<li><b>Un score qui réduit le défaut, sans l’éliminer.</b> Le défaut historique global du portefeuille est de 23 %, contre 16,69 % pour les clients approuvés, soit 6,31 points de moins. Le risque reste élevé, ce qui justifie le plafonnement des montants et une revue renforcée de la zone « Revoir ».</li>
+<li><b>Un score qui sépare bien les décisions.</b> Les scores moyens sont de 72 à 76 pour les approuvés, 57 à 62 pour les dossiers à revoir et 39 à 43 pour les refus, avec des écarts faibles d’un segment à l’autre : la décision dépend du score, pas de l’appartenance au segment.</li>
+<li><b>Un portefeuille concentré.</b> 99,7 % du montant accordé va aux salariés publics (54,34 %) et privés (45,36 %), contre seulement 0,28 % pour les PME et les commerçants informels réunis. Le meilleur dossier atteint $13,7K, soit plus de deux fois le plafond de $5K recommandé.</li>
+<li><b>Top 10 des clients financés : peu de dépendance à un seul client.</b> Les dix plus gros crédits totalisent environ $61K, soit près de 3 % des $2,14M accordés (montants arrondis lus sur le graphique). Seuls trois dépassent $5K ($13,7K, $7,8K et $6,2K) ; les sept autres se situent entre $4,7K et $4,9K, juste sous ce seuil. Le dossier à $13,7K est donc celui à plafonner en priorité.</li>
+</ul>
+<p style="color:var(--muted);font-size:.95rem">Ces constats décrivent un jeu de données synthétique et ne permettent aucune conclusion sur les emprunteurs congolais.</p>
+
+<h3 style="font-size:1.3rem;margin-top:2rem">Recommandations au CODIR</h3>
+<ul>
+<li>Déployer le flux Google Forms, Google Sheets et n8n pour supprimer le traitement manuel.</li>
+<li>Plafonner les gros crédits au-delà de 5 000 $ et renforcer la revue analyste sur la zone « Revoir » (score de 50 à 69), vu le défaut historique de 16,69 % chez les clients approuvés.</li>
+<li>Ouvrir progressivement aux PME et aux commerçants, aujourd’hui presque absents du portefeuille accordé (0,28 % à eux deux), avec des micro-montants et un suivi de trésorerie.</li>
+</ul>
+
+<div class="note"><b>Limites assumées.</b> Les données sont synthétiques, issues d’un jeu Zenodo calibré sur le Zimbabwe : aucune conclusion ne vaut pour les emprunteurs congolais. Le projet n’inclut ni PAR 30/60/90, ni LGD/EAD, ni analyse par cohortes, ni choc de change USD/CDF.</div>
+
+<div class="cta" style="margin-top:0">
+<a class="btn" href="projets/scoring-credit/note-codir.pdf">Note au CODIR (PDF)</a>
+<a class="btn" href="projets/scoring-credit/pipeline_kadea_finance.py">Code du pipeline</a>
+<a class="btn" href="projets/scoring-credit/dashboard_scoring_credit.pbix" download>Fichier Power BI</a>
+</div>
+</article>
+
+<div class="soon" style="margin-top:3rem"><h3 style="font-size:1.3rem;color:var(--ink)">Observatoire de devises</h3><p style="margin:.4rem 0 0">Prochain projet à venir sur cette page.</p></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Contact</h2>
+<p>Je cherche un premier poste ou un stage en analyse de données. Écrivez-moi, je réponds vite.</p>
+<div class="cta" style="margin-top:1rem">
+<a class="btn pri" href="mailto:akazadimpindji@gmail.com">akazadimpindji@gmail.com</a>
+<a class="btn" href="https://www.linkedin.com/in/loïc-kazadi-186b801b1">LinkedIn</a>
+<a class="btn" href="https://github.com/Loic-kazadi">GitHub</a>
+</div></div></section>
+
+<footer><div class="wrap">© 2026 Loïc Kazadi · Kinshasa, RDC</div></footer>
+</body>
+</html>
