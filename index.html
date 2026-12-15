@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Loïc Kazadi – Data Analyst junior, Kinshasa</title>
-<meta name="claude:search" content="Portfolio d’un data analyst junior basé à Kinshasa. Présente un projet de scoring de crédit pour une institution financière fictive (Kadea Finance) : pipeline Python et SQL, automatisation n8n, tableau de bord Power BI. Style sobre inspiré d’une scorecard : Approuver, Revoir, Refuser.">
+<meta name="claude:search" content="Portfolio d’un data analyst junior basé à Kinshasa. Deux projets pour une institution financière fictive (Kadea Finance) : un scoring de crédit (Approuver, Revoir, Refuser) et un observatoire automatisé des taux de change. Pipelines Python et SQL, automatisation n8n, tableaux de bord Power BI.">
 <meta name="description" content="Portfolio de Loïc Kazadi, Data Analyst junior à Kinshasa : Python, SQL, Power BI, n8n.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
@@ -97,8 +97,9 @@ footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);f
 
 <section id="projets"><div class="wrap">
 <h2>Projets</h2>
+<p style="margin-top:-.4rem"><a href="#scoring">Scoring de crédit</a> · <a href="#devises">Observatoire des taux de change</a></p>
 
-<article>
+<article id="scoring">
 <div class="proj-head"><h3>Kadea Finance : scoring de crédit</h3><span style="color:var(--muted)">Projet chef-d’œuvre, Kadea Academy, 2026</span></div>
 <p><b>Question du directeur :</b> à qui accorder un crédit, pour quel montant, et comment traiter chaque nouvelle demande sans refaire l’analyse à la main ?</p>
 
@@ -132,10 +133,10 @@ footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);f
 <h3 style="font-size:1.3rem;margin-top:2rem">Analyse des résultats</h3>
 <ul>
 <li><b>Une politique très sélective.</b> Seuls 18,5 % des clients sont approuvés, et les montants accordés ($2,14M) représentent environ 6,8 % des montants demandés ($31,25M) : le plafonnement réduit fortement l’exposition.</li>
-<li><b>Un score qui réduit le défaut, sans l’éliminer.</b> Le défaut historique global du portefeuille est de 23 %, contre 16,69 % pour les clients approuvés, soit 6,31 points de moins. Le risque reste élevé, ce qui justifie le plafonnement des montants et une revue renforcée de la zone « Revoir ».</li>
+<li><b>Un score qui réduit le défaut, sans l’éliminer.</b> Le défaut historique global du portefeuille est de 23 %, contre 16,69 % pour les clients approuvés, soit 6,31 points de moins. Le risque reste élevé, ce qui justifie le plafonnement des montants et une revue renforcée de la zone « Revoir ».</li>
 <li><b>Un score qui sépare bien les décisions.</b> Les scores moyens sont de 72 à 76 pour les approuvés, 57 à 62 pour les dossiers à revoir et 39 à 43 pour les refus, avec des écarts faibles d’un segment à l’autre : la décision dépend du score, pas de l’appartenance au segment.</li>
 <li><b>Un portefeuille concentré.</b> 99,7 % du montant accordé va aux salariés publics (54,34 %) et privés (45,36 %), contre seulement 0,28 % pour les PME et les commerçants informels réunis. Le meilleur dossier atteint $13,7K, soit plus de deux fois le plafond de $5K recommandé.</li>
-<li><b>Top 10 des clients financés : peu de dépendance à un seul client.</b> Les dix plus gros crédits totalisent environ $61K, soit près de 3 % des $2,14M accordés (montants arrondis lus sur le graphique). Seuls trois dépassent $5K ($13,7K, $7,8K et $6,2K) ; les sept autres se situent entre $4,7K et $4,9K, juste sous ce seuil. Le dossier à $13,7K est donc celui à plafonner en priorité.</li>
+<li><b>Top 10 des clients financés : peu de dépendance à un seul client.</b> Les dix plus gros crédits totalisent environ $61K, soit près de 3 % des $2,14M accordés. Seuls trois dépassent $5K ($13,7K, $7,8K et $6,2K) ; les sept autres se situent entre $4,7K et $4,9K, juste sous ce seuil. Le dossier à $13,7K est donc celui à plafonner en priorité.</li>
 </ul>
 <p style="color:var(--muted);font-size:.95rem">Ces constats décrivent un jeu de données synthétique et ne permettent aucune conclusion sur les emprunteurs congolais.</p>
 
@@ -155,7 +156,60 @@ footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);f
 </div>
 </article>
 
-<div class="soon" style="margin-top:3rem"><h3 style="font-size:1.3rem;color:var(--ink)">Observatoire de devises</h3><p style="margin:.4rem 0 0">Prochain projet à venir sur cette page.</p></div>
+<article id="devises" style="margin-top:4rem;padding-top:3rem;border-top:1px solid var(--line)">
+<div class="proj-head"><h3>Kadea Finance : observatoire automatisé des taux de change</h3><span style="color:var(--muted)">Projet de fin de module 3, Kadea Academy, 2026</span></div>
+<p><b>Question de la direction :</b> disposer chaque matin à 6 h, sans intervention humaine, d’un bulletin fiable sur les devises suivies, replacé dans leur contexte macroéconomique, et être prévenu quand quelque chose bouge de façon anormale.</p>
+
+<div class="kpis">
+<div class="kpi"><b>8</b><span>devises suivies (CDF, NGN, GHS, KES, ZAR, RWF, XAF, XOF)</span></div>
+<div class="kpi k-ok"><b>06 h 00</b><span>bulletin automatique, chaque jour</span></div>
+<div class="kpi k-no"><b>1,82</b><span>volatilité annuelle du CDF, la plus élevée</span></div>
+<div class="kpi k-rev"><b>23,40 %</b><span>inflation moyenne du Ghana, la plus élevée</span></div>
+<div class="kpi"><b>J+1 à J+7</b><span>horizon de prévision du taux</span></div>
+</div>
+
+<h3 style="font-size:1.3rem;margin-top:2rem">Ce que j’ai construit</h3>
+<ol class="steps">
+<li><b>Pipeline de données.</b> Extraction des taux de change quotidiens (API open.er-api.com) et des indicateurs macroéconomiques (API Banque mondiale : inflation, taux de change officiel), avec cache local et mode hors ligne. Un contrat de données bloquant rejette les données invalides (devise non autorisée, date mal formée, inflation hors de la plage de −50 % à 500 %, colonnes ou valeurs manquantes). Transformation en taux croisés face au CDF, volatilité mensuelle et jointure taux × macro, puis chargement idempotent avec clé déterministe, journal d’exécution et charge utile JSON prête pour un webhook.</li>
+<li><b>Automatisation n8n.</b> Un déclencheur planifié à 6 h interroge l’API de taux, un nœud de code (JavaScript) traite la réponse, l’historique est complété dans Google Sheets, puis une branche conditionnelle envoie un e-mail de notification (Gmail). Toute variation du taux de change déclenche l’alerte, visible sur le tableau de bord et dans l’e-mail reçu par le directeur dès 6 h.</li>
+<li><b>Modèle prédictif.</b> Régression Ridge multi-horizon (J+1 à J+7) sur le logarithme du taux, à partir des données Yahoo Finance depuis 2020, avec découpage chronologique entre entraînement et test et une référence naïve (le taux actuel), que le modèle bat pour certaines devises mais pas pour d’autres.</li>
+<li><b>Tableau de bord Power BI.</b> Deux pages avec filtre par devise : volatilité annuelle, croisement dépréciation × inflation par pays, évolution comparée en base 100, prévision face au taux actuel et carte « Alerte Taux de Change ».</li>
+</ol>
+
+<figure><img src="assets/devises-volatilite.jpg" alt="Tableau de bord Power BI : volatilité annuelle par devise et croisement dépréciation et inflation par pays" loading="lazy">
+<figcaption>Page « Dynamique des taux de change » : le CDF est la devise la plus volatile (1,82), loin devant le NGN et le GHS.</figcaption></figure>
+
+<div class="grid2">
+<figure><img src="assets/devises-base100-prediction.jpg" alt="Évolution comparée des devises en base 100 et graphique Prédiction vs taux actuel (référence naïve)" loading="lazy">
+<figcaption>Vue « Tout » : base 100 de toutes les devises (échelle logarithmique) et prévision face au taux actuel, référence naïve. Le point à environ 550 au 20 septembre est la prévision du XOF seul, et non une chute (voir l’analyse).</figcaption></figure>
+<figure><img src="assets/n8n-devises.jpg" alt="Workflow n8n : déclencheur à 6 h, requête API, code, Google Sheets, condition, notification Gmail" loading="lazy">
+<figcaption>Flux n8n : déclencheur à 6 h, requête API, traitement, historique Google Sheets, condition, e-mail.</figcaption></figure>
+</div>
+
+<h3 style="font-size:1.3rem;margin-top:2rem">Analyse des résultats</h3>
+<ul>
+<li><b>Le CDF est la devise la plus volatile.</b> Son indice de volatilité annuelle atteint 1,82, contre environ 0,65 pour le NGN, 0,20 pour le GHS et 0,05 pour le RWF, le plus bas du groupe.</li>
+<li><b>Une dépréciation cumulée très forte.</b> En base 100 (échelle logarithmique), le CDF dépasse 100 000, devant le NGN et le GHS (entre 5 000 et 8 000 environ), tandis que le XOF reste proche de 100.</li>
+<li><b>Inflation et dépréciation ne vont pas toujours ensemble.</b> Le Ghana affiche l’inflation moyenne la plus élevée (23,40 %), et la zone CEMAC la dépréciation moyenne du CDF la plus élevée (41,15). Le nuage de points du croisement montre une relation dispersée.</li>
+<li><b>Une performance variable selon les devises face à la référence naïve.</b> Le modèle ne bat pas la référence naïve pour certaines devises, mais la bat pour d’autres. Pour le CDF, la prévision oscille entre environ 2 280 et 2 287 CDF pour 1 USD du 13 au 19 septembre, contre un taux actuel de 2 262,50 (jusqu’à +1,07 % d’écart le 18 septembre). Même constat pour le GHS (11,47 prévu contre 11,42 le 19 septembre) et le ZAR (entre 16,12 et 16,19 prévu contre environ 16,10). La courbe claire représente le taux du jour de calcul (référence naïve) : la capacité prédictive du modèle dépend donc de la devise analysée.</li>
+<li><b>Pas de chute : la courbe change de devise.</b> Sur la vue « Tout », le point à environ 550 au 20 septembre n’est pas un effondrement mais la prévision d’une seule devise, le XOF (557,31 prévu contre 565,03 de taux actuel, soit environ −1,4 %). À cette date, le maximum ne retient que les devises dont l’horizon va jusqu’au 20 septembre, et la courbe bascule donc sur le XOF. Devise par devise, la prévision reste stable.</li>
+</ul>
+
+<h3 style="font-size:1.3rem;margin-top:2rem">Recommandations à la direction</h3>
+<ul>
+<li>Déployer le flux n8n de 6 h avec une source unique, pour que Kinshasa, Goma et Lubumbashi utilisent le même référentiel de taux chaque matin.</li>
+<li>Limiter le CDF au besoin de liquidité opérationnelle et orienter l’excédent vers des devises à faible volatilité (par exemple XOF ou RWF), sous réserve de liquidité et de corridors disponibles.</li>
+<li>Ne pas fonder de décision de change sur la seule prévision pour les devises où le modèle ne bat pas la référence naïve, ajuster le seuil d’alerte pour limiter le nombre d’alertes et soumettre tout arbitrage de devise à une validation de la trésorerie sur le taux du jour.</li>
+</ul>
+
+<div class="note"><b>Limites.</b> Les données sont réelles (open.er-api.com, API de la Banque mondiale, Yahoo Finance), mais Kadea Finance est une institution fictive. Le modèle ne bat pas la référence naïve pour certaines devises, mais la bat pour d’autres devises : il ne doit pas servir seul de base à une décision de change, et des pistes d’amélioration (autres variables, autre horizon) restent à explorer. Comme toute variation du taux déclenche l’alerte, celle-ci peut se produire très souvent : un seuil plus sélectif reste à calibrer. Les taux sont quotidiens et les indicateurs macroéconomiques annuels. Le graphique de prévision se lit devise par devise.</div>
+
+<div class="cta" style="margin-top:0">
+<a class="btn" href="projets/observatoire-devises/note-codir.pdf">Note à la direction (PDF)</a>
+<a class="btn" href="projets/observatoire-devises/pipeline_observatoire_devises.py">Code du pipeline</a>
+<a class="btn" href="projets/observatoire-devises/dashboard_observatoire_devises.pbix" download>Fichier Power BI</a>
+</div>
+</article>
 </div></section>
 
 <section id="contact"><div class="wrap">
